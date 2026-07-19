@@ -1,5 +1,5 @@
 import React, { useRef, useState, useEffect } from "react";
-import { Shield, Sparkles, Upload, ShieldAlert, Users, Calendar, Clock, Eye, EyeOff } from "lucide-react";
+import { Shield, Sparkles, ShieldAlert, Users, Calendar, Clock, Eye, EyeOff } from "lucide-react";
 import type { StadiumState } from "../../types";
 
 const getTeamEmoji = (teamName: string) => {
