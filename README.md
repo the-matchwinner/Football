@@ -34,7 +34,7 @@ Instead of showing only traditional, disconnected dashboards, StadiumSense creat
 
 ## 🔗 Live Links
 
-* 🌐 **Live Demo**: [http://localhost:5173](http://localhost:5173)
+* 🌐 **Live Demo**: [https://frontend-umber-gamma-80.vercel.app](https://frontend-umber-gamma-80.vercel.app)
 * 🐙 **GitHub Repository**: [https://github.com/the-matchwinner/Football](https://github.com/the-matchwinner/Football)
 * 🏆 **Virtual PromptWars Challenge 4
 
