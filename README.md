@@ -36,7 +36,7 @@ Instead of showing only traditional, disconnected dashboards, StadiumSense creat
 
 * 🌐 **Live Demo**: [http://localhost:5173](http://localhost:5173)
 * 🐙 **GitHub Repository**: [https://github.com/the-matchwinner/Football](https://github.com/the-matchwinner/Football)
-* 🏆 **PromptWars Submission**: [Google PromptWars Submission Entry](#)
+* 🏆 **Virtual PromptWars Challenge 4
 
 ---
 
