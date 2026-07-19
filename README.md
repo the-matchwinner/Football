@@ -361,12 +361,6 @@ This project was created for **Google PromptWars Virtual Challenge #4**.
 
 ---
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
 ## 👤 Author
 
 * **Kabir Mendiratta**
