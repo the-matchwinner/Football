@@ -1,0 +1,160 @@
+{
+  "stadiumId": "stade_de_france",
+  "name": "Stade de France",
+  "dimensions": {
+    "length": 110,
+    "width": 80,
+    "height": 28
+  },
+  "lighting": {
+    "ambientColor": "#1e293b",
+    "ambientIntensity": 0.7,
+    "floodlightIntensity": 1.5,
+    "skyColor": "#0f172a"
+  },
+  "entities": {
+    "gates": {
+      "Gate_A": {
+        "name": "Gate A - North Entrance",
+        "pos": [0, 0.5, -30],
+        "type": "gate",
+        "connections": ["Zone_North", "Ramp_North_Gate", "Taxi_Stand_North"]
+      },
+      "Gate_B": {
+        "name": "Gate B - East Entrance",
+        "pos": [30, 0.5, 0],
+        "type": "gate",
+        "connections": ["Zone_East", "Shuttle_Gate_B", "Lift_East_Stand"]
+      },
+      "Gate_C": {
+        "name": "Gate C - South Entrance",
+        "pos": [0, 0.5, 30],
+        "type": "gate",
+        "connections": ["Zone_South", "Metro_Stadium_Station"]
+      },
+      "Gate_D": {
+        "name": "Gate D - West Entrance",
+        "pos": [-30, 0.5, 0],
+        "type": "gate",
+        "connections": ["Zone_West"]
+      }
+    },
+    "zones": {
+      "Zone_North": {
+        "name": "North Stand",
+        "pos": [0, 3.5, -20],
+        "size": [45, 6, 8],
+        "type": "stand",
+        "connections": ["Gate_A"]
+      },
+      "Zone_East": {
+        "name": "East Stand",
+        "pos": [20, 3.5, 0],
+        "size": [8, 6, 36],
+        "type": "stand",
+        "connections": ["Gate_B", "Lift_East_Stand"]
+      },
+      "Zone_South": {
+        "name": "South Stand",
+        "pos": [0, 3.5, 20],
+        "size": [45, 6, 8],
+        "type": "stand",
+        "connections": ["Gate_C"]
+      },
+      "Zone_West": {
+        "name": "West Stand",
+        "pos": [-20, 3.5, 0],
+        "size": [8, 6, 36],
+        "type": "stand",
+        "connections": ["Gate_D"]
+      }
+    },
+    "transport": {
+      "Metro_Stadium_Station": {
+        "name": "Metro Stadium Station",
+        "pos": [45, 0, 45],
+        "type": "train",
+        "connections": ["Gate_C"]
+      },
+      "Shuttle_Gate_B": {
+        "name": "Shuttle Gate B",
+        "pos": [40, 0, 10],
+        "type": "bus",
+        "connections": ["Gate_B"]
+      },
+      "Taxi_Stand_North": {
+        "name": "Taxi Stand North",
+        "pos": [-10, 0, -40],
+        "type": "taxi_stand",
+        "connections": ["Gate_A"]
+      }
+    },
+    "accessibility": {
+      "Lift_East_Stand": {
+        "name": "East Stand Elevator",
+        "pos": [18, 3, 2],
+        "type": "elevator",
+        "connections": ["Zone_East", "Gate_B"]
+      },
+      "Ramp_North_Gate": {
+        "name": "North Entrance Ramp",
+        "pos": [2, 0.2, -28],
+        "type": "ramp",
+        "connections": ["Gate_A", "Zone_North"]
+      }
+    },
+    "medical": {
+      "Med_A": {
+        "name": "Medical Kiosk North",
+        "pos": [-22, 0.5, -22],
+        "type": "medical_room",
+        "connections": ["Zone_North"]
+      },
+      "Med_B": {
+        "name": "First Aid Center South",
+        "pos": [22, 0.5, 22],
+        "type": "medical_room",
+        "connections": ["Zone_South"]
+      }
+    },
+    "waste": {
+      "Waste_North": {
+        "name": "North Waste Station",
+        "pos": [5, 0.5, -28],
+        "type": "waste_bin",
+        "connections": ["Zone_North"]
+      },
+      "Waste_East": {
+        "name": "East Waste Station",
+        "pos": [28, 0.5, 5],
+        "type": "waste_bin",
+        "connections": ["Zone_East"]
+      }
+    }
+  },
+  "paths": {
+    "ambulance": [
+      [0, 0.1, 50],
+      [0, 0.1, 35],
+      [10, 0.1, 25],
+      [22, 0.5, 22]
+    ],
+    "accessible": [
+      [0, 0.2, -30],
+      [2, 0.2, -28],
+      [15, 0.5, -15],
+      [18, 3, 2]
+    ],
+    "cleaning": [
+      [-22, 0.5, -22],
+      [-15, 1, -25],
+      [5, 0.5, -28]
+    ],
+    "redirect": [
+      [0, 0.1, -30],
+      [15, 0.1, -25],
+      [28, 0.5, -5],
+      [20, 6, 0]
+    ]
+  }
+}
